@@ -1,8 +1,6 @@
 # Lab 3 - Deep Learning (NLP with PyTorch)
 
-Mohamed Ait Ezzaouite - Master MBD, FST Tanger
-
-Prof. Lotfi Elaachak
+Mohamed Ait Ezzaouite - Master SITBD, FST Tanger
 
 This repo has my work for Lab 3. There are two notebooks:
 
